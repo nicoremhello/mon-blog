@@ -6,7 +6,7 @@ tags: ["tutoriel","image"]
 cover:
     image: "test1.jpg" 
     alt: "Description de la couverture"
-    caption: "Légende affichée sous l'image"
+    caption: "Grandpi et Anne-Zoé"
 ---
 
 Ce nouveau post a été créé manuellement par nicolaspour afficher une image.
