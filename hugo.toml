@@ -1,0 +1,25 @@
+﻿baseURL = "https://winter-grass-6adb.nicolas-remond.workers.dev/" 
+languageCode = "fr-fr"
+title = "Mon Blog de Test"
+theme = "PaperMod"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[[menu.main]]
+  identifier = "articles"
+  name = "Articles"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "tags"
+  name = "Tags"
+  url = "/tags/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "recherche"
+  name = "Recherche"
+  url = "/search/"
+  weight = 30
