@@ -1,6 +1,6 @@
 baseURL = "https://nicoremhello.github.io/mon-blog/"
 languageCode = "fr-fr"
-title = "Mon Blog de Test"
+title = "Mon Blog de Test publié sur github pages"
 theme = "PaperMod"
 
 [outputs]
